@@ -131,9 +131,26 @@ const SocialMediaMarketing = () => {
 
           <div className="rounded-3xl overflow-hidden shadow-xl">
             <img
-              src="/assets/social.jpg"
+              src="/social.jpg"
               alt="Social Media Marketing"
               className="w-full"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* SOCIAL MEDIA NETWORK DIAGRAM */}
+      <section className="py-20 bg-gradient-to-b from-white to-blue-50">
+        <div className="container mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-4">Social Media Ecosystem</h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
+            Integrated strategies across all major social media platforms
+          </p>
+          <div className="flex justify-center mb-12">
+            <img
+              src="/social.jpg"
+              alt="Social Media Marketing Ecosystem"
+              className="w-full max-w-2xl rounded-2xl shadow-2xl"
             />
           </div>
         </div>

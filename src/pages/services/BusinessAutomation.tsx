@@ -120,7 +120,7 @@ const BusinessAutomation = () => {
               <div className="absolute -inset-4 bg-white/20 blur-3xl rounded-full"></div>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-white/20 bg-white/10 min-h-[300px]">
                 <img
-                  src="/assets/auto.png"
+                  src="/auto.png"
                   alt="Futuristic Business Automation and Digital Transformation"
                   className="relative w-full h-auto object-cover transition-transform duration-500 hover:scale-[1.02]"
                 />
@@ -158,6 +158,23 @@ const BusinessAutomation = () => {
                 <div>Error Reduction</div>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* BUSINESS AUTOMATION ECOSYSTEM */}
+      <section className="py-20 bg-gradient-to-b from-white to-cyan-50">
+        <div className="container mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-4">Business Automation Ecosystem</h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
+            Intelligent automation solutions that transform your business operations
+          </p>
+          <div className="flex justify-center mb-12">
+            <img
+              src="/auto.png"
+              alt="Business Automation Ecosystem"
+              className="w-full max-w-3xl rounded-2xl shadow-2xl"
+            />
           </div>
         </div>
       </section>
