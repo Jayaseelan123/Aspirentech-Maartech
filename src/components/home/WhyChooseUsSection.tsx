@@ -1,12 +1,14 @@
 import React from 'react';
 import { Shield, Clock, Users, TrendingUp, Award, Zap } from 'lucide-react';
 
+import CountUp from '../ui/CountUp';
+
 const WhyChooseUsSection = () => {
   const features = [
     {
       icon: Shield,
       title: 'Proven Track Record',
-      description: '6+ years of delivering exceptional results for 275+ clients worldwide with consistent growth.'
+      description: <><CountUp end={6} suffix="+" /> years of delivering exceptional results for <CountUp end={275} suffix="+" /> clients worldwide with consistent growth.</>
     },
     {
       icon: Clock,
@@ -16,7 +18,7 @@ const WhyChooseUsSection = () => {
     {
       icon: Users,
       title: 'Expert Team',
-      description: 'Backed by 6+ years of industry experience and a team of certified specialists dedicated to driving business growth.'
+      description: <>Backed by <CountUp end={6} suffix="+" /> years of industry experience and a team of certified specialists dedicated to driving business growth.</>
     },
     {
       icon: TrendingUp,

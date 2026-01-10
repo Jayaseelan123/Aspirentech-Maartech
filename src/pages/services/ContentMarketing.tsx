@@ -4,7 +4,7 @@ import { ArrowRight, FileText, Target, TrendingUp, Users, BookOpen, CheckCircle,
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "react-router-dom";
-// import contentHero from "@/assets/content-marketing-hero.png"; // Placeholder for future image
+import socialMediaImg from "@/assets/social-media-content.jpg";
 
 const ContentMarketing = () => {
   const [open, setOpen] = useState(false);
@@ -112,15 +112,28 @@ const ContentMarketing = () => {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {contentTypes.map((type, index) => (
-              <Card key={index} className="bg-gradient-card border-0 shadow-card hover:shadow-glow transition-all duration-300">
-                <CardHeader className="text-center">
-                  <div className="mx-auto mb-4 p-3 bg-primary/10 rounded-full w-fit">
+              <Card key={index} className="bg-gradient-card border-0 shadow-card hover:shadow-glow transition-all duration-300 overflow-hidden group">
+                <div className="h-48 overflow-hidden relative">
+                  <img
+                    src={
+                      index === 0 ? "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&q=80&w=600" : // Blog
+                        index === 1 ? "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=600" : // Ebooks
+                          index === 2 ? socialMediaImg : // Social Media - Updated to clearer social apps image
+                            "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=600" // Video - Updated to camera/production image
+                    }
+                    alt={type.title}
+                    className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                </div>
+                <CardHeader className="text-center relative -mt-10">
+                  <div className="mx-auto mb-4 p-3 bg-white rounded-full w-fit shadow-lg transform group-hover:scale-110 transition-transform">
                     {type.icon}
                   </div>
                   <CardTitle className="text-xl">{type.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <CardDescription className="text-center">
+                  <CardDescription className="text-center mb-4">
                     {type.description}
                   </CardDescription>
                 </CardContent>

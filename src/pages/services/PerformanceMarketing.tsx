@@ -8,6 +8,10 @@ import {
   Zap,
   TrendingUp,
   CheckCircle,
+  Facebook,
+  Linkedin,
+  Instagram,
+  Youtube,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -36,24 +40,28 @@ const PerformanceMarketing = () => {
       title: "PPC Advertising",
       description:
         "Strategic pay-per-click campaigns that maximize your advertising spend and drive qualified traffic",
+      image: "https://images.unsplash.com/photo-1533750516457-a7f992034fec?auto=format&fit=crop&q=80&w=600"
     },
     {
       icon: <BarChart3 className="h-8 w-8 text-primary" />,
       title: "Conversion Optimization",
       description:
         "Optimize every touchpoint to increase conversion rates and maximize revenue from existing traffic",
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600"
     },
     {
       icon: <DollarSign className="h-8 w-8 text-primary" />,
       title: "ROI Tracking",
       description:
         "Advanced attribution modeling and analytics to track every dollar spent and revenue generated",
+      image: "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&q=80&w=600"
     },
     {
       icon: <TrendingUp className="h-8 w-8 text-primary" />,
       title: "Growth Hacking",
       description:
         "Innovative strategies and rapid testing to identify high-impact growth opportunities",
+      image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=600"
     },
   ];
 
@@ -66,13 +74,6 @@ const PerformanceMarketing = () => {
     "Real-time optimization and adjustments",
   ];
 
-  const platforms = [
-    "Google Ads",
-    "Facebook Ads",
-    "LinkedIn Ads",
-    "Instagram Ads",
-    
-  ];
 
   return (
     <div className="min-h-screen">
@@ -190,16 +191,24 @@ const PerformanceMarketing = () => {
               {services.map((service, index) => (
                 <Card
                   key={index}
-                  className="bg-gradient-card border-0 shadow-card hover:shadow-glow transition-all duration-300"
+                  className="bg-gradient-card border-0 shadow-card hover:shadow-glow transition-all duration-300 overflow-hidden group"
                 >
-                  <CardHeader className="text-center">
-                    <div className="mx-auto mb-4 p-3 bg-primary/10 rounded-full w-fit">
+                  <div className="h-48 overflow-hidden relative">
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                  </div>
+                  <CardHeader className="text-center relative -mt-10">
+                    <div className="mx-auto mb-4 p-3 bg-white rounded-full w-fit shadow-lg transform group-hover:scale-110 transition-transform">
                       {service.icon}
                     </div>
                     <CardTitle className="text-xl">{service.title}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <CardDescription className="text-center">
+                    <CardDescription className="text-center pb-4">
                       {service.description}
                     </CardDescription>
                   </CardContent>
@@ -220,13 +229,18 @@ const PerformanceMarketing = () => {
                 We optimize campaigns across all major advertising platforms for
                 maximum reach and efficiency
               </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                {platforms.map((platform, index) => (
+              <div className="flex flex-wrap justify-center gap-8 md:gap-12">
+                {[
+                  { icon: Facebook, name: "Facebook Ads", color: "text-blue-600" },
+                  { icon: Linkedin, name: "LinkedIn Ads", color: "text-blue-700" },
+                  { icon: Instagram, name: "Instagram Ads", color: "text-pink-600" },
+                  { icon: Youtube, name: "YouTube Ads", color: "text-red-600" },
+                ].map((platform, index) => (
                   <div
                     key={index}
-                    className="px-6 py-3 bg-gradient-card rounded-full text-black font-medium"
+                    className="p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group"
                   >
-                    {platform}
+                    <platform.icon className={`w-12 h-12 ${platform.color} group-hover:scale-110 transition-transform duration-300`} strokeWidth={1.5} />
                   </div>
                 ))}
               </div>

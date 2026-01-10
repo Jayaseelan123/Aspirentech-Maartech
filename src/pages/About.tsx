@@ -4,12 +4,14 @@ import { Users, Target, Award, Calendar } from "lucide-react";
 import ProcessSection from '../components/home/ProcessSection';
 import aboutHeaderBg from "@/assets/about-header-bg.png";
 import officeTeam from "@/assets/office-team.png";
-import founderProfile from "@/assets/founder-profile.png";
+import founderProfile from "@/assets/founder-new.png";
+import CountUp from "../components/ui/CountUp";
+
 const About = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="py-24 bg-gradient-to-r from-blue-500 to-green-400 text-white relative overflow-hidden">
+      <section className="py-40 bg-gradient-to-r from-blue-500 to-green-400 text-white relative overflow-hidden flex items-center min-h-[500px]">
         <div className="absolute inset-0" style={{ backgroundImage: `url(${aboutHeaderBg})`, backgroundSize: 'cover', backgroundPosition: 'center', opacity: 0.3 }}></div>
         <div className="absolute inset-0 bg-gradient-to-r from-blue-500/80 to-green-400/80"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
@@ -58,25 +60,28 @@ const About = () => {
                 {[
                   {
                     icon: <Calendar className="w-8 h-8 text-blue-500 mx-auto mb-3" />,
-                    number: "2019",
+                    target: 2019,
                     label: "Founded",
                     color: "text-blue-500",
+                    useGrouping: false,
                   },
                   {
                     icon: <Users className="w-8 h-8 text-green-500 mx-auto mb-3" />,
-                    number: "275+",
+                    target: 275,
+                    suffix: "+",
                     label: "Clients Served",
                     color: "text-green-500",
                   },
                   {
                     icon: <Target className="w-8 h-8 text-indigo-500 mx-auto mb-3" />,
-                    number: "6+",
+                    target: 6,
+                    suffix: "+",
                     label: "Years Experience",
                     color: "text-indigo-500",
                   },
                   {
                     icon: <Award className="w-8 h-8 text-blue-500 mx-auto mb-3" />,
-                    number: "4",
+                    target: 4,
                     label: "SaaS Products",
                     color: "text-blue-500",
                   },
@@ -87,7 +92,11 @@ const About = () => {
                   >
                     {item.icon}
                     <div className={`text-2xl font-bold ${item.color}`}>
-                      {item.number}
+                      <CountUp
+                        end={item.target}
+                        suffix={item.suffix}
+                        useGrouping={item.useGrouping}
+                      />
                     </div>
                     <div className="text-sm text-gray-500">{item.label}</div>
                   </div>
@@ -139,7 +148,7 @@ const About = () => {
       <section className="py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="p-12 rounded-2xl shadow bg-gradient-to-r from-blue-50 to-green-50">
-            <img src={founderProfile} alt="Founder" className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg" />
+            <img src={founderProfile} alt="Founder" className="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-cover" />
             <h3 className="text-2xl font-bold mb-4">
               Message from Our Founder
             </h3>

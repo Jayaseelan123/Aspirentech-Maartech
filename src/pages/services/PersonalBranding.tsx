@@ -121,7 +121,7 @@ const PersonalBranding = () => {
           speaking opportunities in just 2 months!"
         </blockquote>
         <cite className="text-green-600 font-semibold">
-          
+
         </cite>
       </section>
 

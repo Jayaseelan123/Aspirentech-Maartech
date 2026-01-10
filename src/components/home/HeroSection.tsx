@@ -4,15 +4,16 @@ import { ArrowRight, Bot, Play, TrendingUp, Users, Zap } from "lucide-react";
 import { PopupModal } from "react-calendly";
 import logo from "@/assets/abss-logo.png";
 import heroIllustration from "@/assets/hero-illustration.png";
+import CountUp from "../ui/CountUp";
 
 const HeroSection = () => {
   const [openCalendly, setOpenCalendly] = useState(false);
 
   const stats = [
-    { icon: Users, value: "275+", label: "Happy Clients", color: "text-primary" },
-    { icon: TrendingUp, value: "6+", label: "Years Experience", color: "text-accent" },
-    { icon: Zap, value: "8", label: " Products", color: "text-success" },
-    { icon: Bot, value: "4", label: "AI Products", color: "text-success" },
+    { icon: Users, target: 275, suffix: "+", label: "Happy Clients", color: "text-primary" },
+    { icon: TrendingUp, target: 6, suffix: "+", label: "Years Experience", color: "text-accent" },
+    { icon: Zap, target: 8, label: " Products", color: "text-success" },
+    { icon: Bot, target: 4, label: "AI Products", color: "text-success" },
   ];
 
   return (
@@ -63,7 +64,9 @@ const HeroSection = () => {
                   <div className="flex justify-center mb-2">
                     <stat.icon className={`w-8 h-8 ${stat.color}`} />
                   </div>
-                  <div className="stats-number">{stat.value}</div>
+                  <div className="stats-number">
+                    <CountUp end={stat.target} suffix={stat.suffix} />
+                  </div>
                   <div className="text-sm text-muted-foreground font-medium">{stat.label}</div>
                 </div>
               ))}
@@ -96,7 +99,9 @@ const HeroSection = () => {
                     <Users className="w-5 h-5 text-success" />
                   </div>
                   <div>
-                    <div className="text-lg font-bold text-success">275+</div>
+                    <div className="text-lg font-bold text-success">
+                      <CountUp end={275} suffix="+" />
+                    </div>
                     <div className="text-xs text-muted-foreground">Clients</div>
                   </div>
                 </div>

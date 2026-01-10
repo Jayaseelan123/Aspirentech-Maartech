@@ -153,8 +153,16 @@ const WebAppDevelopment = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             {/* Web Development */}
-            <div className="group p-8 rounded-3xl bg-gradient-to-br from-primary/10 to-primary/5 border border-primary/20 hover:shadow-2xl transition-all duration-300">
-              <div className="w-16 h-16 rounded-2xl bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <div className="group p-8 rounded-3xl bg-gradient-to-br from-primary/10 to-primary/5 border border-primary/20 hover:shadow-2xl transition-all duration-300 overflow-hidden">
+              <div className="h-48 mb-6 rounded-2xl overflow-hidden relative">
+                <img
+                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600"
+                  alt="Web Development"
+                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+              </div>
+              <div className="w-16 h-16 rounded-2xl bg-primary/20 flex items-center justify-center mb-6">
                 <Globe className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-2xl font-bold mb-4">Web Development</h3>
@@ -179,8 +187,16 @@ const WebAppDevelopment = () => {
             </div>
 
             {/* Mobile Development */}
-            <div className="group p-8 rounded-3xl bg-gradient-to-br from-accent/10 to-accent/5 border border-accent/20 hover:shadow-2xl transition-all duration-300">
-              <div className="w-16 h-16 rounded-2xl bg-accent/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <div className="group p-8 rounded-3xl bg-gradient-to-br from-accent/10 to-accent/5 border border-accent/20 hover:shadow-2xl transition-all duration-300 overflow-hidden">
+              <div className="h-48 mb-6 rounded-2xl overflow-hidden relative">
+                <img
+                  src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=600"
+                  alt="Mobile App Development"
+                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-accent/20 to-transparent"></div>
+              </div>
+              <div className="w-16 h-16 rounded-2xl bg-accent/20 flex items-center justify-center mb-6">
                 <Smartphone className="w-8 h-8 text-accent" />
               </div>
               <h3 className="text-2xl font-bold mb-4">Mobile Development</h3>
@@ -205,8 +221,16 @@ const WebAppDevelopment = () => {
             </div>
 
             {/* Cloud & DevOps */}
-            <div className="group p-8 rounded-3xl bg-gradient-to-br from-success/10 to-success/5 border border-success/20 hover:shadow-2xl transition-all duration-300">
-              <div className="w-16 h-16 rounded-2xl bg-success/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <div className="group p-8 rounded-3xl bg-gradient-to-br from-success/10 to-success/5 border border-success/20 hover:shadow-2xl transition-all duration-300 overflow-hidden">
+              <div className="h-48 mb-6 rounded-2xl overflow-hidden relative">
+                <img
+                  src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=600"
+                  alt="Cloud & DevOps Services"
+                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-success/20 to-transparent"></div>
+              </div>
+              <div className="w-16 h-16 rounded-2xl bg-success/20 flex items-center justify-center mb-6">
                 <Shield className="w-8 h-8 text-success" />
               </div>
               <h3 className="text-2xl font-bold mb-4">Cloud & DevOps</h3>

@@ -5,7 +5,7 @@ import TestimonialsSection from '../components/home/TestimonialsSection';
 import ProcessSection from '../components/home/ProcessSection';
 import WhyChooseUsSection from '../components/home/WhyChooseUsSection';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle, TrendingUp, Users, Zap, Globe, Bot } from 'lucide-react';
+import { ArrowRight, CheckCircle } from 'lucide-react';
 
 // ✅ Client Logos
 import Logo1 from '@/assets/logo1.png';
@@ -24,24 +24,28 @@ import ZiyaLogo from '@/assets/ziya-logo.png';
 import TapionLogo from '@/assets/tapion-logo.png';
 import EcomLogo from '@/assets/tyg.png';
 
+// ✅ Service Images
+import DigitalTransformationImg from '@/assets/digital-transformation.jpg';
+import BusinessAutomationImg from '@/assets/business-automation.jpg';
+
 const Index = () => {
   const services = [
     {
-      icon: TrendingUp,
+      image: DigitalTransformationImg,
       title: 'Digital Transformation',
       description: 'Strategic digital transformation solutions to modernize your business operations and drive growth.',
       path: '/contact',
       features: ['Process Digitization', 'Tech Stack Modernization', 'Digital Strategy'],
     },
     {
-      icon: Globe,
+      image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=2069&auto=format&fit=crop",
       title: 'Web Development',
       description: 'Custom web and application development to build your strong digital presence.',
       path: '/services/web-app-development',
       features: ['Responsive Design', 'Custom Web Apps', 'E-commerce Solutions'],
     },
     {
-      icon: Bot,
+      image: BusinessAutomationImg,
       title: 'Business Automation',
       description: 'Revolutionary AI-powered tools to automate workflows and increase operational efficiency.',
       path: '/services/business-automation',
@@ -108,11 +112,15 @@ const Index = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {services.map((service, index) => (
-              <div key={index} className="service-card group">
-                <div className="flex items-center mb-6">
-                  <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center mr-4">
-                    <service.icon className="w-6 h-6 text-white" />
-                  </div>
+              <div key={index} className="service-card group overflow-hidden">
+                <div className="h-48 overflow-hidden mb-6 rounded-t-xl -mx-6 -mt-6">
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                  />
+                </div>
+                <div className="flex items-center mb-4">
                   <h3 className="text-xl font-semibold">{service.title}</h3>
                 </div>
 

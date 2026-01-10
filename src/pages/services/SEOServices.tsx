@@ -3,7 +3,8 @@ import { Search, Globe, Target, Star, ArrowRight, CheckCircle } from "lucide-rea
 import { Button } from "@/components/ui/button";
 // ✅ Make sure this file exists
 import { Link } from "react-router-dom";
-// import seoHero from "@/assets/seo-service-hero.png"; // Placeholder for future image
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+// import seoHero from "@/assets/seo-service-hero.png"; // Placeholder for future iamge
 const SEOServices = () => {
   const seoFeatures = [
     "Technical SEO Optimization",
@@ -14,6 +15,29 @@ const SEOServices = () => {
     "SEO Content Creation",
     "Performance Tracking & Analytics",
     "Competitor Analysis & Insights",
+  ];
+
+  const services = [
+    {
+      title: "Technical SEO",
+      description: "Optimize site architecture, speed, and mobile performance to ensure search engines can crawl and index your site effectively.",
+      image: "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      title: "Content Strategy",
+      description: "Data-driven content creation that matches user intent, answers questions, and positions your brand as an industry authority.",
+      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      title: "Local SEO",
+      description: "Dominate local search results, manage Google Business Profile, and attract more customers from your specific geographic area.",
+      image: "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      title: "Link Building",
+      description: "Build stronger domain authority through strategic outreach and high-quality backlink acquisition from reputable websites.",
+      image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80"
+    }
   ];
 
   return (
@@ -98,6 +122,42 @@ const SEOServices = () => {
               <div className="opacity-90">{stat.label}</div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Services with Images */}
+      <section className="py-20 px-4 bg-muted/30">
+        <div className="container mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl lg:text-4xl font-extrabold mb-4">
+              Comprehensive SEO Services
+            </h2>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+              We offer a full suite of SEO solutions tailored to improve your visibility and drive growth.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {services.map((service, index) => (
+              <Card key={index} className="overflow-hidden group hover:shadow-xl transition-all duration-300 border-none shadow-lg">
+                <div className="h-48 overflow-hidden">
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                  />
+                </div>
+                <CardHeader>
+                  <CardTitle className="text-xl">{service.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <CardDescription>
+                    {service.description}
+                  </CardDescription>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
         </div>
       </section>
 

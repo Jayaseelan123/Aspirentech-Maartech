@@ -28,24 +28,28 @@ const AdsToAppointment = () => {
       title: "Targeted Ad Campaigns",
       description:
         "Precision-targeted ads that reach your ideal customers at the perfect moment",
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600"
     },
     {
       icon: <Calendar className="h-8 w-8 text-primary" />,
       title: "Seamless Booking",
       description:
         "Frictionless appointment booking system integrated directly with your ads",
+      image: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&q=80&w=600"
     },
     {
       icon: <Phone className="h-8 w-8 text-primary" />,
       title: "Automated Follow-up",
       description:
         "Smart follow-up sequences to convert leads into confirmed appointments",
+      image: "https://images.unsplash.com/photo-1557200134-90327ee9fafa?auto=format&fit=crop&q=80&w=600"
     },
     {
       icon: <Clock className="h-8 w-8 text-primary" />,
       title: "Real-time Scheduling",
       description:
         "Live calendar integration with instant appointment confirmation",
+      image: "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&q=80&w=600"
     },
   ];
 
@@ -173,16 +177,24 @@ const AdsToAppointment = () => {
             {features.map((feature, index) => (
               <Card
                 key={index}
-                className="bg-gradient-card border-0 shadow-card hover:shadow-glow transition-all duration-300"
+                className="bg-gradient-card border-0 shadow-card hover:shadow-glow transition-all duration-300 overflow-hidden group"
               >
-                <CardHeader className="text-center">
-                  <div className="mx-auto mb-4 p-3 bg-primary/10 rounded-full w-fit">
+                <div className="h-48 overflow-hidden relative">
+                  <img
+                    src={feature.image}
+                    alt={feature.title}
+                    className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                </div>
+                <CardHeader className="text-center relative -mt-10">
+                  <div className="mx-auto mb-4 p-3 bg-white rounded-full w-fit shadow-lg transform group-hover:scale-110 transition-transform">
                     {feature.icon}
                   </div>
                   <CardTitle className="text-xl">{feature.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <CardDescription className="text-center">
+                  <CardDescription className="text-center pb-4">
                     {feature.description}
                   </CardDescription>
                 </CardContent>

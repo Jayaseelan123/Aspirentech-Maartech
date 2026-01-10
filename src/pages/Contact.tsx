@@ -260,26 +260,13 @@ const Contact = () => {
             <div className="bg-white rounded-2xl p-6 shadow-card">
               <h3 className="text-xl font-semibold mb-4">Krishnagiri Office</h3>
               <div className="aspect-video bg-secondary rounded-lg flex items-center justify-center text-muted-foreground">
-                <iframe
-                src="https://www.google.com/maps?q=Krishnagiri%20Tamil%20Nadu&output=embed"
-                width="100%"
-                height="300"
-                loading="lazy"
-                className="rounded-lg border"
-              ></iframe>
+                Google Maps - Krishnagiri Location
               </div>
             </div>
             <div className="bg-white rounded-2xl p-6 shadow-card">
               <h3 className="text-xl font-semibold mb-4">Chennai Office</h3>
               <div className="aspect-video bg-secondary rounded-lg flex items-center justify-center text-muted-foreground">
-                
-                 <iframe
-                src="https://www.google.com/maps?q=Chennai%20Tamil%20Nadu&output=embed"
-                width="100%"
-                height="300"
-                loading="lazy"
-                className="rounded-lg border"
-              ></iframe>
+                Google Maps - Chennai Location
               </div>
             </div>
           </div>

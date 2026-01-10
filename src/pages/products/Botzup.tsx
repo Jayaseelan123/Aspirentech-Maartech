@@ -79,11 +79,11 @@ const Botzup = () => {
             <div className="relative mt-12 lg:mt-0 order-1 lg:order-2">
               <div className="absolute -inset-10 bg-white/20 blur-3xl rounded-full"></div>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-white/20 bg-white/10 min-h-[300px]">
-              <img
-                src={BotzupHeroV2}
-                alt="AI Chatbot Illustration"
-                className="relative w-full max-h-[600px] object-cover transition-transform duration-500 hover:-rotate-1"
-              />
+                <img
+                  src={BotzupHeroV2}
+                  alt="AI Chatbot Illustration"
+                  className="relative w-full max-h-[600px] object-cover transition-transform duration-500 hover:-rotate-1"
+                />
 
               </div>
               {/* Floating element */}
@@ -145,26 +145,52 @@ const Botzup = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="card-hover p-8 text-center">
-              <div className="text-4xl mb-4">💬</div>
-              <h3 className="text-xl font-semibold mb-4">Customer Support</h3>
-              <p className="text-muted-foreground">
-                Automate customer inquiries, provide instant responses, and escalate complex issues to human agents.
-              </p>
+            <div className="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 bg-white">
+              <div className="h-48 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80"
+                  alt="Customer Support"
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+              </div>
+              <div className="p-8 text-center">
+                <h3 className="text-xl font-semibold mb-4">Customer Support</h3>
+                <p className="text-muted-foreground">
+                  Automate customer inquiries, provide instant responses, and escalate complex issues to human agents.
+                </p>
+              </div>
             </div>
-            <div className="card-hover p-8 text-center">
-              <div className="text-4xl mb-4">🎯</div>
-              <h3 className="text-xl font-semibold mb-4">Lead Generation</h3>
-              <p className="text-muted-foreground">
-                Capture and qualify leads automatically, schedule appointments, and nurture prospects through the sales funnel.
-              </p>
+
+            <div className="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 bg-white">
+              <div className="h-48 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+                  alt="Lead Generation"
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+              </div>
+              <div className="p-8 text-center">
+                <h3 className="text-xl font-semibold mb-4">Lead Generation</h3>
+                <p className="text-muted-foreground">
+                  Capture and qualify leads automatically, schedule appointments, and nurture prospects through the sales funnel.
+                </p>
+              </div>
             </div>
-            <div className="card-hover p-8 text-center">
-              <div className="text-4xl mb-4">🛒</div>
-              <h3 className="text-xl font-semibold mb-4">E-commerce</h3>
-              <p className="text-muted-foreground">
-                Guide customers through product selection, handle order inquiries, and provide personalized shopping experiences.
-              </p>
+
+            <div className="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 bg-white">
+              <div className="h-48 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=800&q=80"
+                  alt="E-commerce"
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+              </div>
+              <div className="p-8 text-center">
+                <h3 className="text-xl font-semibold mb-4">E-commerce</h3>
+                <p className="text-muted-foreground">
+                  Guide customers through product selection, handle order inquiries, and provide personalized shopping experiences.
+                </p>
+              </div>
             </div>
           </div>
         </div>
